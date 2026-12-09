@@ -1,0 +1,54 @@
+/* Block editor styles: mirrors the front-end prose. */
+body {
+  font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "Helvetica Neue", Arial, "PingFang SC", "Hiragino Sans GB", "Microsoft YaHei", sans-serif;
+  font-size: 16px;
+  line-height: 1.85;
+  color: #374151;
+}
+p { margin: 1.1em 0; }
+h1, h2, h3, h4, h5, h6 { color: #111827; line-height: 1.3; font-weight: 700; }
+h2 { font-size: 24px; }
+h3 { font-size: 20px; }
+h4 { font-size: 17px; }
+a { color: #111827; text-decoration: underline; text-decoration-color: #d1d5db; text-underline-offset: 3px; }
+a:hover { text-decoration-color: #111827; }
+blockquote { border-left: 3px solid #e5e7eb; padding-left: 18px; color: #6b7280; margin: 1.4em 0; }
+code {
+  font-family: ui-monospace, SFMono-Regular, "SF Mono", Menlo, Consolas, monospace;
+  font-size: 0.86em; background: #f9fafb; border: 1px solid #f3f4f6;
+  border-radius: 6px; padding: 2px 6px; color: #111827;
+}
+pre {
+  background: #f9fafb; border: 1px solid #e5e7eb; border-radius: 12px;
+  padding: 16px 18px; font-size: 13.5px; line-height: 1.7; overflow: auto;
+}
+pre code { background: none; border: 0; padding: 0; }
+img { border-radius: 10px; }
+figcaption { font-size: 13px; color: #9ca3af; text-align: center; margin-top: 8px; }
+hr { border: 0; border-top: 1px solid #f3f4f6; margin: 2.4em 0; }
+table { width: 100%; border-collapse: collapse; font-size: 14.5px; }
+th, td { border: 1px solid #e5e7eb; padding: 8px 12px; text-align: left; }
+th { background: #f9fafb; color: #111827; }
+
+/* Notice block preview */
+.quiet-notice {
+  --n-bg: #f9fafb; --n-line: #e5e7eb; --n-ink: #374151; --n-body: #4b5563;
+  margin: 1.4em 0; padding: 14px 16px;
+  border: 1px solid var(--n-line); border-radius: 12px; background: var(--n-bg);
+}
+.quiet-notice-head { display: flex; align-items: center; gap: 8px; font-weight: 600; font-size: 15px; color: var(--n-ink); }
+.quiet-notice-icon { display: inline-flex; }
+.quiet-notice-icon svg { width: 18px; height: 18px; }
+.quiet-notice-body { margin-top: 6px; font-size: 14.5px; color: var(--n-body); }
+.quiet-notice--success { --n-bg: #ecfdf5; --n-line: #a7f3d0; --n-ink: #047857; --n-body: #065f46; }
+.quiet-notice--warning { --n-bg: #fffbeb; --n-line: #fde68a; --n-ink: #b45309; --n-body: #92400e; }
+.quiet-notice--error   { --n-bg: #fef2f2; --n-line: #fecaca; --n-ink: #b91c1c; --n-body: #991b1b; }
+
+/* Button block preview */
+.wp-block-button__link {
+  background: #111827; color: #ffffff; border: 1px solid #111827;
+  border-radius: 999px; padding: 10px 24px; font-size: 15px; font-weight: 600;
+}
+.wp-block-button.is-style-outline .wp-block-button__link {
+  background: transparent; color: #111827; border: 1px solid #d1d5db;
+}

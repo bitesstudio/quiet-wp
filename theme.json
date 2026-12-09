@@ -1,0 +1,35 @@
+{
+  "$schema": "https://schemas.wp.org/trunk/theme.json",
+  "version": 3,
+  "settings": {
+    "layout": {
+      "contentSize": "720px",
+      "wideSize": "960px"
+    },
+    "color": {
+      "defaultPalette": false,
+      "defaultGradients": false,
+      "palette": [
+        { "slug": "ink", "color": "#111827", "name": "墨黑" },
+        { "slug": "body", "color": "#4b5563", "name": "正文灰" },
+        { "slug": "muted", "color": "#9ca3af", "name": "浅灰" },
+        { "slug": "line", "color": "#e5e7eb", "name": "边框灰" },
+        { "slug": "wash", "color": "#f9fafb", "name": "浅底" },
+        { "slug": "white", "color": "#ffffff", "name": "纯白" }
+      ]
+    },
+    "typography": {
+      "fluid": true
+    }
+  },
+  "styles": {
+    "color": {
+      "text": "#374151"
+    },
+    "elements": {
+      "link": {
+        "color": { "text": "#111827" }
+      }
+    }
+  }
+}
