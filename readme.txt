@@ -1,5 +1,5 @@
 === Quiet ===
-Contributors: 64bitaka
+Contributors: bitesstudio
 Tags: blog, one-column, custom-logo, custom-menu, featured-images, threaded-comments, translation-ready, wide-blocks
 Requires at least: 6.6
 Tested up to: 7.15
